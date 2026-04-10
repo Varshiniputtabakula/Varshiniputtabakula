@@ -38,43 +38,6 @@ I enjoy transforming complex data and models into **clear, explainable, end-to-e
   <img src="https://img.shields.io/badge/Agentic_AI-FF9800?style=for-the-badge&logo=openai&logoColor=white" />
 </p>
 
----
-
-## 🚀 Featured Projects
-
-### 💳 Loan Default Prediction System
-<p>
-  <a href="https://github.com/varshiniputtabakula/Loan-Default-Prediction">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=varshiniputtabakula&repo=Loan-Default-Prediction&theme=tokyonight" />
-  </a>
-</p>
-**Tech:** DNN, LSTM, Transformer, PyTorch  
-**Highlights:** Rule-based risk correction • Decimal probability outputs • Streamlit deployment  
-
----
-
-### 🧠 AI Resume Analyzer
-<p>
-  <a href="https://github.com/varshiniputtabakula/AI-Resume-Analyzer">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=varshiniputtabakula&repo=AI-Resume-Analyzer&theme=tokyonight" />
-  </a>
-</p>
-**Tech:** NLP, ML, Python  
-**Highlights:** Resume parsing • ATS scoring • Job-skill matching logic  
-
----
-
-### 🏦 Java ATM Simulator
-<p>
-  <a href="https://github.com/varshiniputtabakula/ATM-Simulator">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=varshiniputtabakula&repo=ATM-Simulator&theme=tokyonight" />
-  </a>
-</p>
-**Tech:** Java, JavaFX, JDBC, MySQL  
-**Highlights:** Secure login • Transaction history • Database-driven backend  
-
----
-
 ## 📊 GitHub Analytics
 
 <p align="center">
